@@ -12,9 +12,9 @@ import (
 	"sync/atomic"
 	"time"
 
-	"github.com/quic-go/qpack"
 	"github.com/cxio/quic-wtls"
 	"github.com/cxio/quic-wtls/qlogwriter"
+	"github.com/quic-go/qpack"
 )
 
 // RawServerConn is an HTTP/3 server connection.
@@ -168,7 +168,7 @@ func (c *RawServerConn) handleRequestStream(str *stateTrackingStream) {
 		return
 	}
 
-	connState := conn.ConnectionState().TLS
+	connState := stdlibConnectionState(conn.ConnectionState().TLS)
 	req.TLS = &connState
 	req.RemoteAddr = conn.RemoteAddr().String()
 

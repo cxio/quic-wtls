@@ -3,7 +3,6 @@ package quic
 import (
 	"bytes"
 	"context"
-	"crypto/tls"
 	"errors"
 	"math"
 	"net"
@@ -12,6 +11,8 @@ import (
 	"testing"
 	"testing/synctest"
 	"time"
+
+	tls "github.com/cxio/wtls"
 
 	"github.com/cxio/quic-wtls/internal/protocol"
 	"github.com/cxio/quic-wtls/internal/qerr"

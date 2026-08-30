@@ -1,13 +1,14 @@
 package http09
 
 import (
-	"crypto/tls"
 	"fmt"
 	"io"
 	"net"
 	"net/http"
 	"net/http/httptest"
 	"testing"
+
+	tls "github.com/cxio/wtls"
 
 	"github.com/cxio/quic-wtls"
 	"github.com/cxio/quic-wtls/internal/testdata"

@@ -3,10 +3,11 @@
 package handshake
 
 import (
-	"crypto/tls"
 	"net"
 	"reflect"
 	"testing"
+
+	tls "github.com/cxio/wtls"
 
 	"github.com/stretchr/testify/require"
 )

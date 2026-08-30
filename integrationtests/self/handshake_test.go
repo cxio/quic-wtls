@@ -3,7 +3,6 @@ package self_test
 import (
 	"context"
 	"crypto/fips140"
-	"crypto/tls"
 	"errors"
 	"fmt"
 	"io"
@@ -13,6 +12,8 @@ import (
 	"sync/atomic"
 	"testing"
 	"time"
+
+	tls "github.com/cxio/wtls"
 
 	"github.com/cxio/quic-wtls"
 	quicproxy "github.com/cxio/quic-wtls/integrationtests/tools/proxy"

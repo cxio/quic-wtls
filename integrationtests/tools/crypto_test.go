@@ -1,11 +1,12 @@
 package tools
 
 import (
-	"crypto/tls"
 	"crypto/x509"
 	"io"
 	"net"
 	"testing"
+
+	tls "github.com/cxio/wtls"
 
 	"github.com/stretchr/testify/require"
 )

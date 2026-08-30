@@ -1,3 +1,5 @@
+github.com/cxio/wtls v0.2.0 h1:rw5ySnCt9+Za2t6B0h9Inx4wkCQ9KfOX2yubtK46LRI=
+github.com/cxio/wtls v0.2.0/go.mod h1:VScXgM991+KRE1uUsr2h0/LFtl3Tbu/H/gU4S1gYfSM=
 github.com/davecgh/go-spew v1.1.0/go.mod h1:J7Y8YcW2NihsgmVo/mv3lAwl/skON4iLHjSsI+c5H38=
 github.com/google/go-cmp v0.6.0 h1:ofyhxvXcZhMsU5ulbFiLKl/XBFqE1GSq7atu8tAmTRI=
 github.com/google/go-cmp v0.6.0/go.mod h1:17dUlkBOakJ0+DkrSSNjCkIjxS6bF9zb3elmeNGIjoY=

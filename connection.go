@@ -3,7 +3,6 @@ package quic
 import (
 	"bytes"
 	"context"
-	"crypto/tls"
 	"errors"
 	"fmt"
 	"io"
@@ -13,6 +12,8 @@ import (
 	"sync"
 	"sync/atomic"
 	"time"
+
+	tls "github.com/cxio/wtls"
 
 	"github.com/cxio/quic-wtls/internal/ackhandler"
 	"github.com/cxio/quic-wtls/internal/handshake"

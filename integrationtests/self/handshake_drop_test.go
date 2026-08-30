@@ -3,7 +3,6 @@ package self_test
 import (
 	"bytes"
 	"context"
-	"crypto/tls"
 	"fmt"
 	"io"
 	mrand "math/rand/v2"
@@ -14,6 +13,8 @@ import (
 	"testing"
 	"testing/synctest"
 	"time"
+
+	tls "github.com/cxio/wtls"
 
 	"github.com/cxio/quic-wtls"
 	"github.com/cxio/quic-wtls/internal/protocol"

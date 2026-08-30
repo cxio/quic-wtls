@@ -2,9 +2,10 @@ package handshake
 
 import (
 	"context"
-	"crypto/tls"
 	"errors"
 	"io"
+
+	tls "github.com/cxio/wtls"
 
 	"github.com/cxio/quic-wtls/internal/monotime"
 	"github.com/cxio/quic-wtls/internal/protocol"

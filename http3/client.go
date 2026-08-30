@@ -12,10 +12,10 @@ import (
 	"sync"
 	"time"
 
-	"github.com/quic-go/qpack"
 	"github.com/cxio/quic-wtls"
 	"github.com/cxio/quic-wtls/http3/qlog"
 	"github.com/cxio/quic-wtls/qlogwriter"
+	"github.com/quic-go/qpack"
 )
 
 const (
@@ -472,7 +472,7 @@ func (c *ClientConn) doRequest(req *http.Request, str *RequestStream) (*http.Res
 		}
 		break
 	}
-	connState := c.conn.ConnectionState().TLS
+	connState := stdlibConnectionState(c.conn.ConnectionState().TLS)
 	res.TLS = &connState
 	res.Request = req
 	return res, nil

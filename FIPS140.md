@@ -1,5 +1,9 @@
 # FIPS 140-3
 
+> **注意：**
+> 由于 wTLS 处于 Go 标准库之外，无法访问 `crypto/internal/fips140`，因此不提供 *FIPS* 模式。
+> 其中对 FIPS 配置的判断被替换成了 `fips140tlsRequired()`，返回值恒为 false。
+
 quic-go relies on the Go standard library for cryptography, including the Go Cryptographic Module described in [The FIPS 140-3 Go Cryptographic Module](https://go.dev/blog/fips140). quic-go does not seek separate FIPS 140-3 validation as a cryptographic module. This document explains how quic-go uses Go standard library cryptography for QUIC operations relevant to FIPS 140-3.
 
 Starting with quic-go v0.60, the behavior described here applies when built with Go 1.26 or newer. With older Go versions, quic-go still builds and runs as usual, without any attempt to meet FIPS 140 requirements.

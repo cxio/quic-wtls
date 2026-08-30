@@ -3,7 +3,6 @@ package self_test
 import (
 	"bytes"
 	"context"
-	"crypto/tls"
 	"fmt"
 	"io"
 	"net"
@@ -13,6 +12,8 @@ import (
 	"testing"
 	"testing/synctest"
 	"time"
+
+	tls "github.com/cxio/wtls"
 
 	"github.com/cxio/quic-wtls"
 	"github.com/cxio/quic-wtls/internal/protocol"
@@ -798,7 +799,7 @@ func Test0RTTRejectedOnALPNChanged(t *testing.T) {
 		// switch to different ALPN on the server side
 		tlsConf.NextProtos = []string{"new-alpn"}
 		// Append to the client's ALPN.
-		// crypto/tls will attempt to resume with the ALPN from the original connection
+		// github.com/cxio/wtls will attempt to resume with the ALPN from the original connection
 		clientTLSConf.NextProtos = append(clientTLSConf.NextProtos, "new-alpn")
 		counter, tracer := newPacketTracer()
 		ln, err = tr.ListenEarly(

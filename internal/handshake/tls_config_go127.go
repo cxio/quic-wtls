@@ -3,8 +3,9 @@
 package handshake
 
 import (
-	"crypto/tls"
 	"net"
+
+	tls "github.com/cxio/wtls"
 )
 
 func setupConfigForClient(conf *tls.Config) *tls.Config {

@@ -2,9 +2,10 @@ package quic
 
 import (
 	"context"
-	"crypto/tls"
 	"errors"
 	"net"
+
+	tls "github.com/cxio/wtls"
 
 	"github.com/cxio/quic-wtls/internal/protocol"
 )

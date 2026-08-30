@@ -2,11 +2,12 @@ package self_test
 
 import (
 	"context"
-	"crypto/tls"
 	"errors"
 	"net"
 	"testing"
 	"time"
+
+	tls "github.com/cxio/wtls"
 
 	"github.com/cxio/quic-wtls"
 	"github.com/cxio/quic-wtls/qlogwriter"
@@ -128,7 +129,7 @@ func TestConnContextOnServerSide(t *testing.T) {
 	checkContext(connContextChan, true)
 	checkContext(tracerContextChan, true)
 	checkContext(streamContextChan, true)
-	// crypto/tls cancels the context when the TLS handshake completes.
+	// github.com/cxio/wtls cancels the context when the TLS handshake completes.
 	checkContext(tlsGetConfigForClientContextChan, false)
 	checkContext(tlsGetCertificateContextChan, false)
 }
@@ -283,7 +284,7 @@ func TestContextOnClientSide(t *testing.T) {
 
 	checkContext(conn.Context(), true)
 	checkContext(str.Context(), true)
-	// crypto/tls cancels the context when the TLS handshake completes
+	// github.com/cxio/wtls cancels the context when the TLS handshake completes
 	checkContextFromChan(tlsContextChan, false)
 	checkContextFromChan(tracerContextChan, false)
 }

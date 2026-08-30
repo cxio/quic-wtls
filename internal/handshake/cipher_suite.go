@@ -5,8 +5,9 @@ import (
 	"crypto/aes"
 	"crypto/cipher"
 	"crypto/fips140"
-	"crypto/tls"
 	"fmt"
+
+	tls "github.com/cxio/wtls"
 
 	"golang.org/x/crypto/chacha20poly1305"
 )

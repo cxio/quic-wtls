@@ -3,10 +3,11 @@ package handshake
 import (
 	"crypto"
 	"crypto/cipher"
-	"crypto/tls"
 	"encoding/binary"
 	"fmt"
 	"sync/atomic"
+
+	tls "github.com/cxio/wtls"
 
 	"github.com/cxio/quic-wtls/internal/monotime"
 	"github.com/cxio/quic-wtls/internal/protocol"

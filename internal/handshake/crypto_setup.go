@@ -2,13 +2,14 @@ package handshake
 
 import (
 	"context"
-	"crypto/tls"
 	"errors"
 	"fmt"
 	"net"
 	"strings"
 	"sync/atomic"
 	"time"
+
+	tls "github.com/cxio/wtls"
 
 	"github.com/cxio/quic-wtls/internal/protocol"
 	"github.com/cxio/quic-wtls/internal/qerr"
@@ -296,7 +297,7 @@ func (h *cryptoSetup) handleEvent(ev tls.QUICEvent) (err error) {
 		return ev.Err
 	default:
 		// Unknown events should be ignored.
-		// crypto/tls will ensure that this is safe to do.
+		// github.com/cxio/wtls will ensure that this is safe to do.
 		// See the discussion following https://github.com/golang/go/issues/68124#issuecomment-2187042510 for details.
 		return nil
 	}
@@ -374,7 +375,7 @@ func (h *cryptoSetup) getDataForSessionTicket() []byte {
 }
 
 // GetSessionTicket generates a new session ticket.
-// Due to limitations in crypto/tls, it's only possible to generate a single session ticket per connection.
+// Due to limitations in github.com/cxio/wtls, it's only possible to generate a single session ticket per connection.
 // It is only valid for the server.
 func (h *cryptoSetup) GetSessionTicket() ([]byte, error) {
 	if err := h.conn.SendSessionTicket(tls.QUICSessionTicketOptions{

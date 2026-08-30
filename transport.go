@@ -3,13 +3,14 @@ package quic
 import (
 	"context"
 	"crypto/rand"
-	"crypto/tls"
 	"errors"
 	"fmt"
 	"net"
 	"sync"
 	"sync/atomic"
 	"time"
+
+	tls "github.com/cxio/wtls"
 
 	"github.com/cxio/quic-wtls/internal/protocol"
 	"github.com/cxio/quic-wtls/internal/utils"
@@ -126,7 +127,7 @@ type Transport struct {
 	// The context is closed when the connection is closed, or when the handshake fails for any reason.
 	// The context returned from the callback is used to derive every other context used during the
 	// lifetime of the connection:
-	// * the context passed to crypto/tls (and used on the [tls.ClientHelloInfo])
+	// * the context passed to github.com/cxio/wtls (and used on the [tls.ClientHelloInfo])
 	// * the context used by [Config.Tracer]
 	// * the context returned from [Conn.Context]
 	// * the context returned from [SendStream.Context]

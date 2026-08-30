@@ -2,10 +2,11 @@ package qtls
 
 import (
 	"crypto/fips140"
-	"crypto/tls"
 	"fmt"
 	"net"
 	"testing"
+
+	tls "github.com/cxio/wtls"
 
 	"github.com/cxio/quic-wtls/internal/testdata"
 

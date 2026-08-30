@@ -1,8 +1,9 @@
 module github.com/cxio/quic-wtls
 
-go 1.26.0
+go 1.27.0
 
 require (
+	github.com/cxio/wtls v0.2.0
 	github.com/quic-go/go-ossfuzz-seeds v0.1.0
 	github.com/quic-go/qpack v0.6.0
 	github.com/stretchr/testify v1.12.1

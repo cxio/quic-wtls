@@ -4,12 +4,13 @@ import (
 	"context"
 	"crypto/ed25519"
 	"crypto/rand"
-	"crypto/tls"
 	"crypto/x509"
 	"fmt"
 	"io"
 	"log"
 	"math/big"
+
+	tls "github.com/cxio/wtls"
 
 	"github.com/cxio/quic-wtls"
 )

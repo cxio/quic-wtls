@@ -3,11 +3,12 @@ package handshake
 import (
 	"crypto/fips140"
 	"crypto/rand"
-	"crypto/tls"
 	"fmt"
 	mrand "math/rand/v2"
 	"testing"
 	"time"
+
+	tls "github.com/cxio/wtls"
 
 	"github.com/cxio/quic-wtls/internal/monotime"
 	"github.com/cxio/quic-wtls/internal/protocol"

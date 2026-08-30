@@ -1,8 +1,9 @@
 package protocol
 
 import (
-	"crypto/tls"
 	"testing"
+
+	tls "github.com/cxio/wtls"
 
 	"github.com/stretchr/testify/require"
 )

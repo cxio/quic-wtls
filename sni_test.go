@@ -4,12 +4,13 @@ import (
 	"context"
 	"crypto/ecdh"
 	"crypto/rand"
-	"crypto/tls"
 	"encoding/binary"
 	"fmt"
 	"io"
 	mrand "math/rand/v2"
 	"testing"
+
+	tls "github.com/cxio/wtls"
 
 	"github.com/cxio/quic-wtls/internal/protocol"
 	"github.com/cxio/quic-wtls/internal/testdata"

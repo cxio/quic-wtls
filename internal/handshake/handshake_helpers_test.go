@@ -2,10 +2,11 @@ package handshake
 
 import (
 	"crypto/fips140"
-	"crypto/tls"
 	"encoding/hex"
 	"strings"
 	"testing"
+
+	tls "github.com/cxio/wtls"
 
 	"github.com/stretchr/testify/require"
 )

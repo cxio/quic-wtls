@@ -4,8 +4,9 @@ import (
 	"crypto"
 	"crypto/fips140"
 	"crypto/hkdf"
-	"crypto/tls"
 	"fmt"
+
+	tls "github.com/cxio/wtls"
 
 	"github.com/cxio/quic-wtls/internal/protocol"
 )

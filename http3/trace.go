@@ -1,11 +1,12 @@
 package http3
 
 import (
-	"crypto/tls"
 	"net"
 	"net/http/httptrace"
 	"net/textproto"
 	"time"
+
+	tls "github.com/cxio/wtls"
 
 	"github.com/cxio/quic-wtls"
 )
@@ -100,6 +101,6 @@ func traceTLSHandshakeStart(trace *httptrace.ClientTrace) {
 
 func traceTLSHandshakeDone(trace *httptrace.ClientTrace, state tls.ConnectionState, err error) {
 	if trace != nil && trace.TLSHandshakeDone != nil {
-		trace.TLSHandshakeDone(state, err)
+		trace.TLSHandshakeDone(stdlibConnectionState(state), err)
 	}
 }

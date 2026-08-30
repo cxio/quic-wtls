@@ -4,7 +4,6 @@ import (
 	"bytes"
 	"context"
 	"crypto/rand"
-	"crypto/tls"
 	"errors"
 	"fmt"
 	"net"
@@ -13,6 +12,8 @@ import (
 	"testing"
 	"testing/synctest"
 	"time"
+
+	tls "github.com/cxio/wtls"
 
 	"github.com/cxio/quic-wtls/internal/ackhandler"
 	"github.com/cxio/quic-wtls/internal/handshake"
@@ -3151,7 +3152,7 @@ func testConnectionConnectionIDChanges(t *testing.T, sendRetry bool) {
 // When the connection is closed before sending the first packet,
 // we don't send a CONNECTION_CLOSE.
 // This can happen if there's something wrong the tls.Config, and
-// crypto/tls refuses to start the handshake.
+// github.com/cxio/wtls refuses to start the handshake.
 func TestConnectionEarlyClose(t *testing.T) {
 	synctest.Test(t, func(t *testing.T) {
 		mockCtrl := gomock.NewController(t)

@@ -2,12 +2,13 @@ package self_test
 
 import (
 	"context"
-	"crypto/tls"
 	"io"
 	"net"
 	"testing"
 	"testing/synctest"
 	"time"
+
+	tls "github.com/cxio/wtls"
 
 	"github.com/cxio/quic-wtls"
 

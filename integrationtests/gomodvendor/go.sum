@@ -1,3 +1,5 @@
+github.com/cxio/wtls v0.2.0 h1:rw5ySnCt9+Za2t6B0h9Inx4wkCQ9KfOX2yubtK46LRI=
+github.com/cxio/wtls v0.2.0/go.mod h1:VScXgM991+KRE1uUsr2h0/LFtl3Tbu/H/gU4S1gYfSM=
 github.com/quic-go/go-ossfuzz-seeds v0.1.0 h1:APacT+iIaNF6fd8AGEiN3bT/Jtkd2jz4v4TzM7MFjy0=
 github.com/quic-go/go-ossfuzz-seeds v0.1.0/go.mod h1:3IOHRbJIc+L6YKMwfDtJAM9Vj9k0YY4muhuyUYk5tbk=
 github.com/quic-go/qpack v0.6.0 h1:g7W+BMYynC1LbYLSqRt8PBg5Tgwxn214ZZR34VIOjz8=

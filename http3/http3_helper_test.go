@@ -6,7 +6,6 @@ import (
 	"crypto"
 	"crypto/ed25519"
 	"crypto/rand"
-	"crypto/tls"
 	"crypto/x509"
 	"crypto/x509/pkix"
 	"errors"
@@ -20,11 +19,13 @@ import (
 	"testing"
 	"time"
 
-	"github.com/quic-go/qpack"
+	tls "github.com/cxio/wtls"
+
 	"github.com/cxio/quic-wtls"
 	"github.com/cxio/quic-wtls/http3/qlog"
 	"github.com/cxio/quic-wtls/qlogwriter"
 	"github.com/cxio/quic-wtls/quicvarint"
+	"github.com/quic-go/qpack"
 
 	"github.com/stretchr/testify/require"
 )
